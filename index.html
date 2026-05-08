@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+
+    <div class="container">
+
+      <h1>Weather App 🌤️</h1>
+
+      <!-- SEARCH -->
+      <div class="search-area">
+        <input 
+          type="text" 
+          id="city-input" 
+          placeholder="Enter city name..." 
+        />
+        <button id="search-btn">Search</button>
+      </div>
+
+      <!-- ERROR MESSAGE -->
+      <div class="error" id="error">
+        ❌ City not found. Please try again!
+      </div>
+
+      <!-- WEATHER CARD -->
+      <div class="weather-card" id="weather-card">
+
+        <div class="city-name" id="city-name">Bengaluru</div>
+        <div class="country" id="country">IN</div>
+
+        <img id="weather-icon" src="" alt="weather icon" />
+
+        <div class="temperature" id="temperature">28°C</div>
+        <div class="description" id="description">Clear Sky</div>
+
+        <div class="details">
+          <div class="detail-item">
+            <span class="label">Humidity</span>
+            <span class="value" id="humidity">60%</span>
+          </div>
+          <div class="detail-item">
+            <span class="label">Wind Speed</span>
+            <span class="value" id="wind">12 km/h</span>
+          </div>
+          <div class="detail-item">
+            <span class="label">Feels Like</span>
+            <span class="value" id="feels-like">26°C</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
